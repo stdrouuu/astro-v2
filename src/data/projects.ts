@@ -1,5 +1,6 @@
 import type { ImageMetadata } from 'astro';
 import stockinfoCover from '../assets/projects/stockinfo-preview.webp';
+import upmatchCover from '../assets/projects/upmatch.webp';
 import deepTraceCover from '../assets/projects/deeptrace-cover.webp';
 import bisachordCover from '../assets/projects/bisachord.webp';
 import memeinCover from '../assets/projects/memein2.webp';
@@ -53,10 +54,28 @@ export const projects: Project[] = [
     code: 'https://github.com/stdrouuu/StockInfo',
   },
   {
+    slug: 'upmatch',
+    title: 'Upmatch',
+    category: 'Academic',
+    period: 'Sep–Nov 2026',
+    summary: 'A job matching app that ranks part-time openings in Greater Jakarta around students’ preferences.',
+    context: 'We followed CRISP-DM methodology to collect and prepare listings from four job portals, then built a browser-based decision support system for comparing openings and user preferences.',
+    highlights: [
+      'Set priorities for job category, pay, location, work hours, and skills in a questionnaire.',
+      'Rank openings with SMARTER and use Rank Order Centroid (ROC) to turn priorities into weights.',
+      'Compare required skills using TF-IDF and cosine similarity, and explore how changes in priorities affect the rankings.',
+    ],
+    stack: ['CRISP-DM', 'Data Mining', 'Python', 'React'],
+    cover: { src: upmatchCover, alt: 'Upmatch homepage with a button to browse part-time jobs and previews of job categories' },
+    mark: 'UP',
+    tone: 'blue',
+    demo: 'https://upmatch.pages.dev/',
+  },
+  {
     slug: 'deeptrace',
     title: 'DeepTrace',
     category: 'Academic',
-    period: '2026',
+    period: 'Sep–Oct 2026',
     summary: 'A computer vision forensic app to analyze deepfake photos for StyleGAN, FaceSwap, and Face2Face manipulation.',
     context: 'Built as a team project for a Computer Vision course. DeepTrace checks for a face with MTCNN, then runs three specialized models through a FastAPI backend.',
     highlights: [
@@ -113,7 +132,7 @@ export const projects: Project[] = [
     slug: 'windows-status-bar',
     title: 'Windows Status Bar',
     category: 'Independent',
-    period: '2026',
+    period: 'Nov 2026',
     summary: 'A slim Windows status bar with a live clock, active window title, and quick system controls.',
     context: 'I built this standalone Windows status bar in Rust for my daily workflow and configured its widgets in YAML.',
     contribution: 'I designed the layout and configured the widgets in YAML. I kept the clock centered and grouped the window title and system controls on the right.',
