@@ -1,5 +1,6 @@
 import type { ImageMetadata } from 'astro';
 import stockinfoCover from '../assets/projects/stockinfo-preview.webp';
+import deepTraceCover from '../assets/projects/deeptrace-cover.webp';
 import bisachordCover from '../assets/projects/bisachord.webp';
 import memeinCover from '../assets/projects/memein2.webp';
 import triggCover from '../assets/projects/trigg2.webp';
@@ -50,6 +51,27 @@ export const projects: Project[] = [
     mark: 'SI',
     tone: 'blue',
     code: 'https://github.com/stdrouuu/StockInfo',
+  },
+  {
+    slug: 'deeptrace',
+    title: 'DeepTrace',
+    category: 'Academic',
+    period: '2026',
+    summary: 'A computer vision forensic app to analyze deepfake photos for StyleGAN, FaceSwap, and Face2Face manipulation.',
+    context: 'Built as a team project for a Computer Vision course. DeepTrace checks for a face with MTCNN, then runs three specialized models through a FastAPI backend.',
+    highlights: [
+      'Upload a face photo or paste one from the clipboard.',
+      'Run separate ResNet50 models for StyleGAN and FaceSwap detection.',
+      'Use a MobileNetV2 model to detect Face2Face expression manipulation.',
+    ],
+    stack: ['Python', 'PyTorch', 'FastAPI'],
+    cover: {
+      src: deepTraceCover,
+      alt: 'DeepTrace dashboard with example verdicts: real, fake, and rejected',
+    },
+    mark: 'DT',
+    tone: 'blue',
+    code: 'https://github.com/Owenn4/deepfake-detection-resnet50',
   },
   {
     slug: 'bisachord',
