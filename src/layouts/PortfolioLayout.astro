@@ -59,5 +59,13 @@ const narrowShell = 'max-w-2xl mx-auto px-8 sm:px-12 md:px-16';
         <ContactSection />
       </div>
     </div>
+    <script>
+      const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+      if (!isTouch && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        void import('lenis').then(({ default: Lenis }) => {
+          new Lenis({ autoRaf: true });
+        });
+      }
+    </script>
   </body>
 </html>

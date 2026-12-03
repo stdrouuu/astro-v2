@@ -5,7 +5,7 @@
 @tailwind utilities;
 
 @media (prefers-reduced-motion: no-preference) {
-  html {
+  html:not(:has(#projects:target)) {
     scroll-behavior: smooth;
   }
 }

@@ -43,12 +43,3 @@ const person = {
   <TechSection />
   <CertificationsSection />
 </PortfolioLayout>
-
-<script>
-  const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
-  if (!isTouch && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    void import('lenis').then(({ default: Lenis }) => {
-      new Lenis({ autoRaf: true });
-    });
-  }
-</script>
